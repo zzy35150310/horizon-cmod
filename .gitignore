@@ -1,0 +1,7 @@
+# 本地构建产物
+target/
+cmods/*.dylib
+cmods/*.so
+cmods/*.dll
+.horizon/
+.DS_Store
