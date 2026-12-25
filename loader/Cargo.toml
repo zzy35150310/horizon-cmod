@@ -1,0 +1,10 @@
+[package]
+name = "horizon-cmod"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Horizon 官方模组 API。路径按官方模板写，真正构建时启动器会换成它自己的同版本 SDK。
+# 本模组故意不依赖任何 crates.io 上的包（dlopen/dlsym 直接声明成 extern "C"），
+# 所以不需要 Cargo.lock，也不用联网下依赖。
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

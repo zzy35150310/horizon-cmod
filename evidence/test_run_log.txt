@@ -1,0 +1,29 @@
+===== 加载器 + C 模组在游戏标准输出里的日志（horizon-ctl launch 捕获）=====
+32:[horizon_cmod][信息] 游戏工作目录（cwd）：~/Library/Application Support/horizon/instances/horizon-2-2
+33:[horizon_cmod][信息] 扫描 C 模组文件夹：~/Library/Application Support/horizon/instances/horizon-2-2/cmods
+39:[horizon_cmod][信息] hello.c：C 模组被加载了！
+40:[horizon_cmod][信息] 已加载 C 模组：hello（~/Library/Application Support/horizon/instances/horizon-2-2/cmods/libhello.dylib）
+41:[horizon_cmod][信息] C 模组加载完成，共 1 个
+42:[horizon_cmod][信息] hello.c：服务器已启动
+44:[horizon_cmod][信息] hello.c：玩家 Player53764 进入了游戏
+45:[horizon_cmod][信息] hello.c：服务器已经跑了 100 个 tick
+46:[horizon_cmod][信息] hello.c：服务器已经跑了 200 个 tick
+47:[horizon_cmod][信息] hello.c：服务器已经跑了 300 个 tick
+48:[horizon_cmod][信息] hello.c：服务器已经跑了 400 个 tick
+49:[horizon_cmod][信息] hello.c：服务器已经跑了 500 个 tick
+50:[horizon_cmod][信息] hello.c：服务器已经跑了 600 个 tick
+51:[horizon_cmod][信息] hello.c：服务器已经跑了 700 个 tick
+52:[horizon_cmod][信息] hello.c：服务器已经跑了 800 个 tick
+53:[horizon_cmod][信息] hello.c：服务器已经跑了 900 个 tick
+54:[horizon_cmod][信息] hello.c：服务器已经跑了 1000 个 tick
+55:[horizon_cmod][信息] hello.c：服务器已经跑了 1100 个 tick
+56:[horizon_cmod][信息] hello.c：服务器已经跑了 1200 个 tick
+57:[horizon_cmod][信息] hello.c：服务器已经跑了 1300 个 tick
+58:[horizon_cmod][信息] hello.c：服务器已经跑了 1400 个 tick
+59:[horizon_cmod][信息] hello.c：服务器已经跑了 1500 个 tick
+60:[horizon_cmod][信息] hello.c：服务器已经跑了 1600 个 tick
+61:[horizon_cmod][信息] hello.c：服务器要关闭了，再见
+62:[horizon_cmod][信息] hello.c：玩家 Player53764 离开了游戏
+
+===== 游戏自身日志 latest.log 里由 C 模组 broadcast 写入的行 =====
+43:[01:46:14] [Server thread/INFO]: [Hello C Mod] C 语言模组加载成功！
